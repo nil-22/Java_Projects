@@ -55,8 +55,3 @@ public class MazeSolver {
         StdDraw.show();
     }
 	}
-	
-	/*
-	Hier können Sie bei Bedarf weitere Methoden oder Konstanten
-	unterbringen ...
-	*/
